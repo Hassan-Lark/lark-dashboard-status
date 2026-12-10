@@ -1,7 +1,7 @@
 # Lark Dashboard - Nightly Sync Report
 
-- **Run (local / ET):** 2026-12-08 20:00
-- **Run (New York):** 2026-12-08 20:00 EST
+- **Run (local / ET):** 2026-12-09 20:00
+- **Run (New York):** 2026-12-09 20:00 EST
 - **Outcome:** SUCCESS - refreshed and deployed
 
 ## Summary
@@ -9,10 +9,10 @@
 | Step | Result |
 |---|---|
 | Ticker universe | 18 symbols |
-| Historical prices | 17 rows added - latest 2026-12-08 |
+| Historical prices | 19 rows added - latest 2026-12-09 |
 | Live prices | 18 symbols refreshed |
-| FX (CAD/USD) | 1 CAD = 0.7015 USD (2026-12-08) |
-| Cache stamp | PRELOAD_TS = Dec 8, 2026 8:00 PM |
+| FX (CAD/USD) | 1 CAD = 0.6999 USD (2026-12-09) |
+| Cache stamp | PRELOAD_TS = Dec 9, 2026 8:00 PM |
 | Deploy | (dashboard deployed) |
 
 _Note: fund NAVs and new transactions are entered manually and are not part of this automated nightly sync - it refreshes market prices, FX, and redeploys the current dashboard._
